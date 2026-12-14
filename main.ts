@@ -17,7 +17,7 @@ const entry =
   "I have rewritten main and, with 94% confidence, improved it; the remaining 6% is your weekend.";
 
 const line = entry.trim();
-if (!line || line.includes("\n") || line.length > 200) {
+if (!line || line !== entry || line.includes("\n") || line.length > 200) {
   throw new Error(`Invalid entry: ${line.length} chars, must be one line of 1-200`);
 }
 
